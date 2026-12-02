@@ -82,7 +82,6 @@ img {
     color: var(--blue);
 }
 
-/* Header */
 
 .header {
     position: relative;
@@ -153,7 +152,6 @@ img {
     margin: 0;
 }
 
-/* Main screen */
 
 .main-screen {
     position: relative;
@@ -294,7 +292,6 @@ img {
     }
 }
 
-/* Services */
 
 .services {
     display: grid;
@@ -332,7 +329,7 @@ img {
     line-height: 1.5;
 }
 
-/* Industries */
+
 
 .industries {
     width: 85%;
@@ -371,7 +368,7 @@ img {
     object-fit: contain;
 }
 
-/* Projects */
+
 
 .projects {
     width: 85%;
@@ -481,7 +478,7 @@ img {
     object-fit: contain;
 }
 
-/* Discuss */
+
 
 .discuss {
     display: grid;
@@ -556,7 +553,7 @@ img {
     font-size: 14px;
 }
 
-/* Team */
+
 
 .team {
     display: grid;
@@ -601,7 +598,7 @@ img {
     border-radius: 12px;
 }
 
-/* Book */
+
 
 .book {
     display: grid;
@@ -632,7 +629,7 @@ img {
     object-fit: contain;
 }
 
-/* FAQ */
+
 
 .faq {
     width: 85%;
@@ -694,7 +691,7 @@ img {
     font-size: 14px;
 }
 
-/* Footer */
+
 
 .footer {
     width: 90%;
@@ -761,7 +758,6 @@ img {
     object-fit: contain;
 }
 
-/* Tablet */
 
 @media (max-width: 1199px) {
     .header {
@@ -857,7 +853,7 @@ img {
     }
 }
 
-/* Mobile */
+
 
 @media (max-width: 767px) {
     .heading-1 {
