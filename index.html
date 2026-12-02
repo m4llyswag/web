@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,71 +5,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IT Website</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="src/assets/styles/style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <header class="header">
-        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+    <header class="site-header">
+        <div class="header-content">
+            <button class="menu-button" type="button"
+                aria-label="Navigation menu"
+                aria-controls="navigation"
+                aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-        <a class="logo" href="index.html">IT WEBSITE</a>
+            <a class="header-logo" href="#top">IT WEBSITE</a>
 
-        <nav class="menu">
-            <ul class="menu-list">
-                <li><a href="#services">Services</a></li>
-                <li><a href="#team">Media</a></li>
-                <li><a href="#projects">Cases</a></li>
-                <li><a href="#faq">FAQ</a></li>
-                <li><a href="#contacts">Contacts</a></li>
-            </ul>
-        </nav>
+            <nav class="header-navigation" id="navigation">
+                <ul class="navigation-list">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#team">Media</a></li>
+                    <li><a href="#projects">Cases</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contacts">Contacts</a></li>
+                </ul>
+            </nav>
 
-        <address class="header-contacts">
-            <p><a href="tel:+77072548147">+7 (707) 254 81 47</a></p>
-            <p><a href="tel:+77783959026">+7 (778) 395 90 26</a></p>
-            <p><a href="mailto:itcompany@mail.com">itcompany@mail.com</a></p>
-        </address>
+            <address class="header-contacts">
+                <p><a class="header-contact" href="tel:+77072548147">+7 (707) 254 81 47</a></p>
+                <p><a class="header-contact" href="tel:+77783959026">+7 (778) 395 90 26</a></p>
+                <p><a class="header-contact" href="mailto:itcompany@mail.com">itcompany@mail.com</a></p>
+            </address>
+        </div>
     </header>
 
     <hr>
 
-    <main>
-        <section class="main-screen">
-
-            <div class="main-screen-text">
-                <h1 class="heading-1">Development of <span class="accent">mobile applications</span> and <span class="accent">web services</span> of any complexity</h1>
-                <p class="text">We create mobile applications for iOS, Android that transfer your business to mobile applications of your customers' devices</p>
-            </div>
-
-            <form class="call-form" action="#" method="post">
-                <h2 class="heading-2">Leave your contacts and we will call you back within 30 minutes</h2>
-
-                <p class="text">
-                    <label for="call-phone">Phone number</label><br>
-                    <input class="form-input" type="tel" id="call-phone" name="phone" placeholder="+7 (799) 999-99-99">
-                </p>
-
-                <p class="text">
-                    <label for="call-name">Full name</label><br>
-                    <input class="form-input" type="text" id="call-name" name="full_name" placeholder="Nikita">
-                </p>
-
-                <button class="submit-button" type="submit">Get consultation</button>
-            </form>
-
-            <div class="main-screen-images" aria-hidden="true">
-                <div class="images-inner">
-                    <div class="images-column column-up">
+    <main id="top">
+        <section class="hero-section">
+            <div class="hero-image" aria-hidden="true">
+                <div class="hero-columns">
+                    <div class="hero-column">
                         <img src="images/phone-nike.png" alt="">
                         <img src="images/phone-review.png" alt="">
                         <img src="images/phone-chat.png" alt="">
@@ -78,8 +55,7 @@
                         <img src="images/phone-review.png" alt="">
                         <img src="images/phone-chat.png" alt="">
                     </div>
-
-                    <div class="images-column column-down">
+                    <div class="hero-column hero-column-down">
                         <img src="images/phone-new-chat.png" alt="">
                         <img src="images/phone-almaty.png" alt="">
                         <img src="images/phone-settings.png" alt="">
@@ -89,38 +65,69 @@
                     </div>
                 </div>
             </div>
+
+            <div class="hero-inner">
+                <div class="hero-content">
+                    <h1>
+                        Development of <span>mobile applications</span> and
+                        <span>web services</span> of any complexity
+                    </h1>
+                    <p>
+                        We create mobile applications for iOS, Android that transfer your business to mobile applications of your customers' devices
+                    </p>
+                </div>
+
+                <form class="callback-form" action="#" method="post">
+                    <h2>Leave your contacts and we will call you back within 30 minutes</h2>
+
+                    <div class="form-fields">
+                        <label for="callback-phone">
+                            Phone number
+                            <input type="tel" id="callback-phone" name="phone" placeholder="+7 (799) 999-99-99">
+                        </label>
+
+                        <label for="callback-name">
+                            Full name
+                            <input type="text" id="callback-name" name="name" placeholder="Nikita">
+                        </label>
+
+                        <button type="submit">Get consultation</button>
+                    </div>
+                </form>
+            </div>
         </section>
 
         <hr>
 
         <section class="services" id="services">
-            <div class="services-text">
-                <h2 class="heading-2">Full development cycle</h2>
-                <p class="text">We use proven technologies</p>
+            <div class="services-inner">
+                <div class="services-heading">
+                    <h2>Full development cycle</h2>
+                    <p>We use proven technologies</p>
 
-                <h3 class="heading-3">Web</h3>
-                <p class="text">PHP <span class="slash">/</span> Javascript <span class="slash">/</span> Node.JS <span class="slash">/</span> Web Socket <span class="slash">/</span> Socket.io <span class="slash">/</span> Vue.js <span class="slash">/</span> Nuxt <span class="slash">/</span> MySQL <span class="slash">/</span> Laravel <span class="slash">/</span> GO lang <span class="slash">/</span> django <span class="slash">/</span> Python</p>
+                    <h3>Web</h3>
+                    <p>PHP <span class="slash">/</span> Javascript <span class="slash">/</span> Node.JS <span class="slash">/</span> Web Socket <span class="slash">/</span> Socket.io <span class="slash">/</span> Vue.js <span class="slash">/</span> Nuxt <span class="slash">/</span> MySQL <span class="slash">/</span> Laravel <span class="slash">/</span> GO lang <span class="slash">/</span> django <span class="slash">/</span> Python</p>
 
-                <h3 class="heading-3">Mobile</h3>
-                <p class="text">Swift <span class="slash">/</span> Kotlin <span class="slash">/</span> Alamofire <span class="slash">/</span> Firebase <span class="slash">/</span> CoreData <span class="slash">/</span> Room <span class="slash">/</span> Realm <span class="slash">/</span> Coroutine <span class="slash">/</span> RxJava <span class="slash">/</span> RxSwift <span class="slash">/</span> Unit Test <span class="slash">/</span> Navigation</p>
+                    <h3>Mobile</h3>
+                    <p>Swift <span class="slash">/</span> Kotlin <span class="slash">/</span> Alamofire <span class="slash">/</span> Firebase <span class="slash">/</span> CoreData <span class="slash">/</span> Room <span class="slash">/</span> Realm <span class="slash">/</span> Coroutine <span class="slash">/</span> RxJava <span class="slash">/</span> RxSwift <span class="slash">/</span> Unit Test <span class="slash">/</span> Navigation</p>
+                </div>
+
+                <ul class="services-list">
+                    <li>iOS development</li>
+                    <li>Android development</li>
+                    <li>Web development</li>
+                    <li>UI/UX design</li>
+                    <li>Testing</li>
+                    <li>Launch</li>
+                    <li>IT consulting</li>
+                </ul>
             </div>
-
-            <ul class="services-list">
-                <li>iOS development</li>
-                <li>Android development</li>
-                <li>Web development</li>
-                <li>UI/UX design</li>
-                <li>Testing</li>
-                <li>Launch</li>
-                <li>IT consulting</li>
-            </ul>
         </section>
 
         <hr>
 
         <section class="industries">
-            <h2 class="heading-2">Developed more than <span class="accent">100</span><br>
-                projects in <span class="accent">15</span> industries</h2>
+            <h2>Developed more than <span class="accent">100</span><br>projects in <span class="accent">15</span> industries</h2>
 
             <ul class="industries-list">
                 <li><img src="images/icons/social-media.svg" alt="">Social media</li>
@@ -144,8 +151,8 @@
         <hr>
 
         <section class="projects" id="projects">
-            <h2 class="heading-2">Projects we are proud of</h2>
-            <p class="text">Our software development company is truly proud of the wonderful clients we have worked with. We enjoy a long-term partnership</p>
+            <h2>Projects we are proud of</h2>
+            <p class="section-description">Our software development company is truly proud of the wonderful clients we have worked with. We enjoy a long-term partnership</p>
 
             <div class="projects-menu">
                 <ul class="projects-names">
@@ -157,15 +164,13 @@
                     <li>BI Partners</li>
                     <li>Europharma</li>
                 </ul>
-
                 <button class="submit-button" type="button">View 100 more projects</button>
             </div>
 
             <article class="project-card">
                 <div class="project-text">
-                    <h3 class="heading-3">I-teka</h3>
-                    <p class="text">The application is designed to search for drugs by availability in pharmacies in cities. During quarantine, the application helped many people, which gives more value.</p>
-
+                    <h3>I-teka</h3>
+                    <p class="muted-text">The application is designed to search for drugs by availability in pharmacies in cities. During quarantine, the application helped many people, which gives more value.</p>
                     <p class="project-tech">Business analysis <span class="slash">/</span> iOS <span class="slash">/</span> Android <span class="slash">/</span> QA <span class="slash">/</span> UI/UX Design</p>
 
                     <ul class="project-info">
@@ -174,8 +179,8 @@
                     </ul>
 
                     <ul class="project-results">
-                        <li><strong>400%</strong> User Growth</li>
-                        <li><strong>+ 200 000</strong> Active Users</li>
+                        <li><strong>400%</strong>User Growth</li>
+                        <li><strong>+ 200 000</strong>Active Users</li>
                     </ul>
 
                     <ul class="project-stores">
@@ -192,21 +197,19 @@
 
         <section class="discuss" id="discuss">
             <div class="discuss-text">
-                <h2 class="heading-2">Let's discuss<br>Your project</h2>
-                <p class="text">Let's figure out how to create an effective application, its cost and terms of its development</p>
+                <h2>Let's discuss<br>Your project</h2>
+                <p class="muted-text">Let's figure out how to create an effective application, its cost and terms of its development</p>
             </div>
 
             <form class="discuss-form" action="#" method="post">
-                <p class="text">
-                    <label for="discuss-phone">Best phone number</label><br>
+                <p class="form-copy">
+                    <label for="discuss-phone">Best phone number</label>
                     <input class="form-input" type="tel" id="discuss-phone" name="phone" placeholder="🇰🇿 +7 (702) 517-11-98">
                 </p>
-
-                <p class="text">
-                    <label for="discuss-name">Full name</label><br>
+                <p class="form-copy">
+                    <label for="discuss-name">Full name</label>
                     <input class="form-input" type="text" id="discuss-name" name="full_name" placeholder="Иван Иванов">
                 </p>
-
                 <button class="submit-button" type="submit">Discuss the project</button>
             </form>
         </section>
@@ -214,50 +217,31 @@
         <hr>
 
         <section class="stages">
-            <h2 class="heading-2">Application Development Stages</h2>
-
+            <h2>Application Development Stages</h2>
             <ol class="stages-list">
                 <li>
-                    <div class="stage-heading">
-                        <img src="images/icons/stage-analysis.svg" alt="">
-                        <h3 class="heading-3">Analysis</h3>
-                    </div>
-                    <p class="text">We write technical specifications for development, taking into account the business processes and technologies of the customer and the needs of users.</p>
+                    <div class="stage-heading"><img src="images/icons/stage-analysis.svg" alt=""><h3>Analysis</h3></div>
+                    <p class="muted-text">We write technical specifications for development, taking into account the business processes and technologies of the customer and the needs of users.</p>
                 </li>
                 <li>
-                    <div class="stage-heading">
-                        <img src="images/icons/stage-design.svg" alt="">
-                        <h3 class="heading-3">Design</h3>
-                    </div>
-                    <p class="text">We adapt the customer's corporate identity to the platform guidelines. We draw convenient and understandable interfaces.</p>
+                    <div class="stage-heading"><img src="images/icons/stage-design.svg" alt=""><h3>Design</h3></div>
+                    <p class="muted-text">We adapt the customer's corporate identity to the platform guidelines. We draw convenient and understandable interfaces.</p>
                 </li>
                 <li>
-                    <div class="stage-heading">
-                        <img src="images/icons/stage-development.svg" alt="">
-                        <h3 class="heading-3">Development</h3>
-                    </div>
-                    <p class="text">We create an extensible architecture, write clean and stable code. We integrate with customer technologies.</p>
+                    <div class="stage-heading"><img src="images/icons/stage-development.svg" alt=""><h3>Development</h3></div>
+                    <p class="muted-text">We create an extensible architecture, write clean and stable code. We integrate with customer technologies.</p>
                 </li>
                 <li>
-                    <div class="stage-heading">
-                        <img src="images/icons/stage-testing.svg" alt="">
-                        <h3 class="heading-3">Testing</h3>
-                    </div>
-                    <p class="text">We carry out functional testing and do bug fixes. We adapt the application to different phone resolutions</p>
+                    <div class="stage-heading"><img src="images/icons/stage-testing.svg" alt=""><h3>Testing</h3></div>
+                    <p class="muted-text">We carry out functional testing and do bug fixes. We adapt the application to different phone resolutions</p>
                 </li>
                 <li>
-                    <div class="stage-heading">
-                        <img src="images/icons/stage-launching.svg" alt="">
-                        <h3 class="heading-3">Launching</h3>
-                    </div>
-                    <p class="text">We design the application page and publish it in the App Store and Google Play stores.</p>
+                    <div class="stage-heading"><img src="images/icons/stage-launching.svg" alt=""><h3>Launching</h3></div>
+                    <p class="muted-text">We design the application page and publish it in the App Store and Google Play stores.</p>
                 </li>
                 <li>
-                    <div class="stage-heading">
-                        <img src="images/icons/stage-support.svg" alt="">
-                        <h3 class="heading-3">Support</h3>
-                    </div>
-                    <p class="text">We monitor the stability of the application, update it for new devices and versions of iOS and Android.</p>
+                    <div class="stage-heading"><img src="images/icons/stage-support.svg" alt=""><h3>Support</h3></div>
+                    <p class="muted-text">We monitor the stability of the application, update it for new devices and versions of iOS and Android.</p>
                 </li>
             </ol>
         </section>
@@ -266,44 +250,38 @@
 
         <section class="team" id="team">
             <div class="team-text">
-                <h2 class="heading-2">Our team</h2>
-                <p class="text">Thousand is a full-cycle digital production company with its own product analytics, design, web and mobile development.</p>
+                <h2>Our team</h2>
+                <p class="muted-text">Thousand is a full-cycle digital production company with its own product analytics, design, web and mobile development.</p>
 
                 <ul class="team-numbers">
-                    <li><strong>28</strong> team members</li>
-                    <li><strong>+100</strong> projects</li>
-                    <li><strong>7 years</strong> in IT sphere</li>
+                    <li><strong>28</strong>team members</li>
+                    <li><strong>+100</strong>projects</li>
+                    <li><strong>7 years</strong>in IT sphere</li>
                 </ul>
 
-                <p class="text">All the necessary specialists - from a designer to a tester - are on our staff. We hire the best specialists in the market. It's expensive but worth it</p>
+                <p class="muted-text">All the necessary specialists - from a designer to a tester - are on our staff. We hire the best specialists in the market. It's expensive but worth it</p>
             </div>
-
-            <div class="team-media">
-                <img src="images/team.png" alt="Our team">
-            </div>
+            <div class="team-media"><img src="images/team.png" alt="Our team"></div>
         </section>
 
         <hr>
 
         <section class="book">
-            <h2 class="heading-2">Get the book for free by leaving your contacts</h2>
+            <h2>Get the book for free by leaving your contacts</h2>
 
             <form class="book-form" action="#" method="post">
-                <p class="text">
-                    <label for="book-phone">Phone number</label><br>
+                <p class="form-copy">
+                    <label for="book-phone">Phone number</label>
                     <input class="form-input" type="tel" id="book-phone" name="phone" placeholder="🇰🇿 +7 (111) 111-11-11">
                 </p>
-
-                <p class="text">
-                    <label for="book-name">Your full name</label><br>
+                <p class="form-copy">
+                    <label for="book-name">Your full name</label>
                     <input class="form-input" type="text" id="book-name" name="full_name">
                 </p>
-
-                <p class="text">
-                    <label for="book-email">email</label><br>
+                <p class="form-copy">
+                    <label for="book-email">email</label>
                     <input class="form-input" type="email" id="book-email" name="email" placeholder="mail@mail.com">
                 </p>
-
                 <button class="submit-button" type="submit">Send me ebook to my mail</button>
             </form>
 
@@ -313,36 +291,34 @@
         <hr>
 
         <section class="faq" id="faq">
-            <h2 class="heading-2">FAQ</h2>
+            <h2>FAQ</h2>
 
             <div class="faq-list">
                 <div class="faq-column">
                     <details class="faq-item">
-                        <summary class="faq-question">What is the cost of a mobile application?</summary>
-                        <p class="text">The price depends on the features of the application, the platforms and how complex the design is.</p>
+                        <summary>What is the cost of a mobile application?</summary>
+                        <p class="muted-text">The price depends on the features of the application, the platforms and how complex the design is.</p>
                     </details>
-
                     <details class="faq-item">
-                        <summary class="faq-question">Do you provide a guarantee for the mobile application?</summary>
-                        <p class="text">Yes, we give a guarantee and fix all bugs for free after the release.</p>
+                        <summary>Do you provide a guarantee for the mobile application?</summary>
+                        <p class="muted-text">Yes, we give a guarantee and fix all bugs for free after the release.</p>
                     </details>
                 </div>
 
                 <div class="faq-column">
                     <details class="faq-item" open>
-                        <summary class="faq-question">How long will development take?</summary>
-                        <p class="text">Development terms directly depend on the requirements for the mobile application, the characteristics of the company, as well as the wishes of the customer.</p>
-                        <p class="text">Average development time from start to finished application:</p>
+                        <summary>How long will development take?</summary>
+                        <p class="muted-text">Development terms directly depend on the requirements for the mobile application, the characteristics of the company, as well as the wishes of the customer.</p>
+                        <p class="muted-text">Average development time from start to finished application:</p>
                         <ul>
                             <li>Medium projects up to 3 months.</li>
                             <li>Large projects about 4-6 months.</li>
                         </ul>
-                        <p class="text">To get a more accurate estimate of the project completion time, it is necessary to determine the main task of the application, think over its logic and functionality.</p>
+                        <p class="muted-text">To get a more accurate estimate of the project completion time, it is necessary to determine the main task of the application, think over its logic and functionality.</p>
                     </details>
-
                     <details class="faq-item">
-                        <summary class="faq-question">I will not tell my idea, do you guarantee confidentiality?</summary>
-                        <p class="text">Yes, we sign a non-disclosure agreement and keep all information about our clients secret.</p>
+                        <summary>I will not tell my idea, do you guarantee confidentiality?</summary>
+                        <p class="muted-text">Yes, we sign a non-disclosure agreement and keep all information about our clients secret.</p>
                     </details>
                 </div>
             </div>
@@ -351,55 +327,57 @@
 
     <hr>
 
-    <footer class="footer" id="contacts">
-        <h2 class="footer-title">IT WEBSITE</h2>
+    <footer class="site-footer" id="contacts">
+        <h2>IT WEBSITE</h2>
 
-        <div class="footer-content">
-            <div class="footer-item">
-                <p class="footer-label"><img src="images/icons/footer-phone.svg" alt="">Contact nums</p>
+        <address class="footer-contacts">
+            <div class="footer-contact">
+                <p class="contact-line"><img src="images/icons/footer-phone.svg" alt="">Contact nums</p>
                 <a href="tel:+77783959026">+7 (778) 395 90 26</a>
             </div>
-
-            <div class="footer-item">
-                <p class="footer-label"><img src="images/icons/footer-mail.svg" alt="">Post</p>
+            <div class="footer-contact">
+                <p class="contact-line"><img src="images/icons/footer-mail.svg" alt="">Post</p>
                 <a href="mailto:mail@mail.com">mail@mail.com</a>
             </div>
-
-            <div class="footer-item">
-                <p class="footer-label"><img src="images/icons/footer-address.svg" alt="">Adress</p>
-                <p>City city, steet st. 90</p>
+            <div class="footer-contact">
+                <p class="contact-line"><img src="images/icons/footer-address.svg" alt="">Adress</p>
+                <span>City city, steet st. 90</span>
             </div>
-
-            <div class="footer-item">
-                <p class="footer-label"><img src="images/icons/footer-request.svg" alt="">Leave a request</p>
+            <div class="footer-contact">
+                <p class="contact-line"><img src="images/icons/footer-request.svg" alt="">Leave a request</p>
                 <a href="#discuss">Leave a request</a>
             </div>
-        </div>
+        </address>
 
-        <p class="footer-text"><img src="images/icons/footer-world.svg" alt="">We work throughout world</p>
+        <p class="footer-note"><img src="images/icons/footer-world.svg" alt="">We work throughout world</p>
     </footer>
 
     <script>
-        const burger = document.querySelector('.burger');
-        const menu = document.querySelector('.menu');
+        const header = document.querySelector(".site-header");
+        const menuButton = document.querySelector(".menu-button");
 
-        burger.addEventListener('click', function () {
-            const isOpen = menu.classList.toggle('menu-open');
-            burger.setAttribute('aria-expanded', isOpen);
+        function setMenu(isOpen) {
+            header.classList.toggle("menu-open", isOpen);
+            menuButton.setAttribute("aria-expanded", isOpen);
+        }
+
+        menuButton.addEventListener("click", () => {
+            setMenu(!header.classList.contains("menu-open"));
         });
 
-        menu.querySelectorAll('a').forEach(function (link) {
-            link.addEventListener('click', function () {
-                menu.classList.remove('menu-open');
-                burger.setAttribute('aria-expanded', 'false');
-            });
+        header.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", () => setMenu(false));
         });
 
-        window.addEventListener('resize', function () {
-            if (window.innerWidth >= 1200) {
-                menu.classList.remove('menu-open');
-                burger.setAttribute('aria-expanded', 'false');
+        document.addEventListener("keydown", event => {
+            if (event.key === "Escape") {
+                setMenu(false);
+                menuButton.focus();
             }
+        });
+
+        window.addEventListener("resize", () => {
+            if (window.innerWidth >= 1200) setMenu(false);
         });
     </script>
 
