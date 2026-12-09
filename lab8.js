@@ -109,3 +109,4 @@ function longestCommonSubstring(words) {
 
 console.log(longestCommonSubstring(['цветок', 'поток', 'хлопок'])); 
 console.log(longestCommonSubstring(['собака', 'гоночная машина', 'машина'])); 
+

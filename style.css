@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: #fff;
+    color: #171717;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.page {
+    padding: 8px 20px;
+}
+
+.tree {
+    width: max-content;
+    max-width: 100%;
+    font-size: 20px;
+}
+
+.tree__list,
+.tree__children {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tree__children {
+    padding-left: 2rem;
+}
+
+.tree__row {
+    display: flex;
+    min-height: 3.05rem;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+}
+
+.tree__row--branch {
+    cursor: pointer;
+}
+
+.tree__row--branch:hover .tree__label {
+    color: #bd0034;
+}
+
+.tree__row--branch:focus-visible {
+    outline: 2px solid #bd0034;
+    outline-offset: 3px;
+}
+
+.tree__item:not(.is-open) > .tree__children {
+    display: none;
+}
+
+.tree__chevron {
+    display: inline-flex;
+    width: 1rem;
+    height: 1rem;
+    flex: 0 0 1rem;
+    align-items: center;
+    justify-content: center;
+    color: #b9b9b9;
+}
+
+.tree__chevron::before {
+    width: 0.45rem;
+    height: 0.45rem;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    content: "";
+    transform: rotate(45deg);
+    transition: transform 160ms ease;
+    margin-top: -0.2rem;
+}
+
+.tree__item--branch:not(.is-open) > .tree__row .tree__chevron::before {
+    transform: rotate(-45deg);
+    margin-top: 0;
+}
+
+.tree__chevron--spacer::before {
+    visibility: hidden;
+}
+
+.tree__folder {
+    position: relative;
+    display: inline-block;
+    width: 1.55rem;
+    height: 1.05rem;
+    flex: 0 0 1.55rem;
+    border-radius: 2px;
+    background: #d0003b;
+}
+
+.tree__folder::before {
+    position: absolute;
+    top: -0.2rem;
+    left: 0.12rem;
+    width: 0.62rem;
+    height: 0.28rem;
+    border-radius: 2px 2px 0 0;
+    background: inherit;
+    content: "";
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
